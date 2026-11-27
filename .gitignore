@@ -1,0 +1,6 @@
+.env
+venv/
+__pycache__/
+article.md
+draft.md
+article.html
